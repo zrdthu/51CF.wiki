@@ -20,7 +20,7 @@
 
 ## 部分学习资料
 
-- 本地网站部署，Windows用户可以使用IIS；Linux和Mac推荐部署`Nginx`或`Apache`
+- 本地网站部署，Windows用户可以使用`IIS`；Linux和Mac推荐部署`Nginx`或`Apache`
 - Phaser官网的[文档][4]、[样例][5]、[社区版官方文档][12]
 - [w3school.com.cn][6]：上面有关于`HTML`、`HTML5`、`JavaScript`、`jQuery`、`CSS`、`CSS3`等的简单入门介绍
 - 一个极其简易的关于Phaser的部署、框架实现的例程：[从零到一：用Phaser.js写意地开发小游戏][11]
