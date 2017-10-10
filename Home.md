@@ -16,7 +16,7 @@
 - 了解`HTML`、`HTML5`、`CSS3`
 - 本地网站部署，方便开发调试
 
->`Phaser.js`是封装过的`HTML5`游戏开发引擎，代码均用`JavaScript`写成；`jQuery`是一个非常好用的`JavaScript`框架，可以使`JavaScript`开发更加方便。这两者都以`JavaScript`为基础，因此要*先学习`JavaScript`*。
+>`Phaser.js`是封装过的`HTML5`游戏开发引擎，代码均用`JavaScript`写成；`jQuery`是一个非常好用的`JavaScript`框架，可以使`JavaScript`开发更加方便。这两者都以`JavaScript`为基础，因此要**先学习`JavaScript`**。
 
 ## 部分学习资料
 
